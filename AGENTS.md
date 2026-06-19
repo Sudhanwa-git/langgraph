@@ -1,8 +1,9 @@
-# AGENTS Instructions
+# AGENTS INSTRUCTIONS-
 
 This repository is a monorepo. Each library lives in a subdirectory under `libs/`.
 
-When you modify code in any library, run the following commands in that library's directory before creating a pull request:
+When u change code in any library, run the following command in that library directory before creating a pull request:
+
 
 - `make format` – run code formatters
 - `make lint` – run the linter
@@ -10,13 +11,13 @@ When you modify code in any library, run the following commands in that library'
 
 To run a particular test file or to pass additional pytest options you can specify the `TEST` variable:
 
-```txt
+txt
 TEST=path/to/test.py make test
-```
+
 
 Other pytest arguments can also be supplied inside the `TEST` variable.
 
-## Libraries
+# Libraries
 
 The repository contains several Python and JavaScript/TypeScript libraries.
 Below is a high-level overview:
@@ -30,12 +31,12 @@ Below is a high-level overview:
 - **sdk-js** – JS/TS SDK for interacting with the LangGraph REST API.
 - **sdk-py** – Python SDK for the LangGraph Server API.
 
-### Dependency map
+# Dependency map
 
 The diagram below lists downstream libraries for each production dependency as
 declared in that library's `pyproject.toml` (or `package.json`).
 
-```text
+text
 checkpoint
 ├── checkpoint-postgres
 ├── checkpoint-sqlite
