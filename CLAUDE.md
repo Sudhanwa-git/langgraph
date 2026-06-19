@@ -1,8 +1,8 @@
-# AGENTS Instructions
+# AGENTS INSTRUCTIONS -
 
-This repository is a monorepo. Each library lives in a subdirectory under `libs/`.
+This repository is a monorepo. So, Each library lives in a subdirectory under `libs/`.
 
-When you modify code in any library, run the following commands in that library's directory before creating a pull request:
+When you modify any code in any library, please run the following commands in that library's directory before creating a pull request:
 
 - `make format` – run code formatters
 - `make lint` – run the linter
@@ -10,9 +10,8 @@ When you modify code in any library, run the following commands in that library'
 
 To run a particular test file or to pass additional pytest options you can specify the `TEST` variable:
 
-```
 TEST=path/to/test.py make test
-```
+
 
 Other pytest arguments can also be supplied inside the `TEST` variable.
 
@@ -35,7 +34,7 @@ Below is a high-level overview:
 The diagram below lists downstream libraries for each production dependency as
 declared in that library's `pyproject.toml` (or `package.json`).
 
-```text
+text
 checkpoint
 ├── checkpoint-postgres
 ├── checkpoint-sqlite
@@ -50,7 +49,6 @@ sdk-py
 └── cli
 
 sdk-js (standalone)
-```
 
 Changes to a library may impact all of its dependents shown above.
 
